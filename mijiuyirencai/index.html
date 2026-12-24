@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密九一人才网网页版_密九一人才网登录入口_密九一人才网招聘信息</title>
+<meta name="description" content="密九一人才网网页版官方品牌站，提供密九一人才网登录入口、企业招聘信息与求职者简历服务，支持多端同步、岗位精准匹配与实时消息提醒。">
+<meta name="keywords" content="密九一人才网网页版,密九一人才网,密九一人才网登录,密九一人才网招聘">
+<link rel="canonical" href="https://www.mi91rencai.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4e6f'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%236fd6c4' font-family='sans-serif'%3E91%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "密九一人才网网页版",
+  "alternateName": "密九一人才网",
+  "url": "https://www.mi91rencai.example/",
+  "description": "密九一人才网网页版官方品牌站，提供企业招聘、简历服务与岗位精准匹配。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "密九一人才网",
+    "url": "https://www.mi91rencai.example/",
+    "logo": "https://www.mi91rencai.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e6f;
+  --brand-2:#2f7ba3;
+  --accent:#12a08a;
+  --accent-soft:#e3f5f1;
+  --ink:#1a2430;
+  --ink-2:#47566b;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(29,78,111,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+  box-shadow:0 6px 14px rgba(29,78,111,.28);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--accent-soft)}
+.main-nav ul{display:flex;align-items:center;gap:1.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;position:relative}
+.main-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--accent);transition:right .25s ease}
+.main-nav a:hover{color:var(--brand);text-decoration:none}
+.main-nav a:hover::after{right:0}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1.05rem!important;border-radius:999px;
+  transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 6px 16px rgba(29,78,111,.22);
+}
+.nav-cta::after{display:none}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(29,78,111,.3)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(18,160,138,.16),transparent 65%),
+    linear-gradient(165deg,#1d4e6f 0%,#255f85 48%,#2f7ba3 100%);
+  color:#eaf4f9;padding:clamp(3rem,8vw,5.2rem) 0 clamp(2.6rem,7vw,4.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;height:70%;
+  background:radial-gradient(closest-side,rgba(111,214,196,.22),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:#7fe0d0}
+.hero p{color:#c9e0ec;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#04241f;box-shadow:0 8px 20px rgba(18,160,138,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,160,138,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f9;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;list-style:none;margin:0;padding:0}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#a9c7d9}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 24px 50px rgba(4,30,48,.32);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:var(--brand)}
+.quick-search{display:flex;gap:.5rem;flex-wrap:wrap}
+.quick-search input{
+  flex:1 1 140px;min-width:0;padding:.65rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.quick-search input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(18,160,138,.18)}
+.quick-search button{
+  flex:none;padding:.65rem 1.15rem;border:none;border-radius:10px;background:var(--brand);
+  color:#fff;font-weight:700;font-size:.92rem;cursor:pointer;transition:background .2s ease;
+}
+.quick-search button:hover{background:var(--brand-2)}
+.hot-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;list-style:none;padding:0}
+.hot-tags li{font-size:.8rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.22rem .8rem;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem);margin:0 0 .6rem;line-height:1.35;color:var(--brand)}
+h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(29,78,111,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d4e4}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;font-weight:800;
+}
+.icon-badge.teal{background:linear-gradient(140deg,#12a08a,#4fc9b1);color:#04241f}
+
+/* Jobs */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.job-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.job{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  box-shadow:0 2px 8px rgba(29,78,111,.05);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.job:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d4e4}
+.job-top{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start}
+.job h3{margin:0;font-size:1.02rem}
+.job .salary{color:#c2351f;font-weight:800;font-size:.95rem;white-space:nowrap}
+.job .meta{color:var(--ink-2);font-size:.86rem;margin:.45rem 0 .75rem}
+.job .tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:0}
+.job .tags li{font-size:.76rem;background:var(--accent-soft);color:#0c6b5c;border-radius:6px;padding:.15rem .55rem;font-weight:600}
+.job-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line)}
+.ghost-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;
+  font-size:.8rem;color:var(--brand);font-weight:600;cursor:pointer;transition:all .2s ease;
+}
+.ghost-btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.ghost-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:6px;
+  background:var(--accent-soft);color:#0c6b5c;font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+.check-list strong{color:var(--ink)}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.95rem 1.15rem;transition:transform .22s ease,box-shadow .22s ease;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.faq details[open]{border-color:#b9d4e4;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.97rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s ease;font-weight:800}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(150deg,#1d4e6f,#2c6f95 55%,#12a08a);
+  color:#eaf4f9;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:0 20px 45px rgba(29,78,111,.25);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#c9e0ec;margin:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 150px;min-width:0;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#bfd8e6}
+.cta-form input:focus{outline:none;border-color:#7fe0d0;background:rgba(255,255,255,.22)}
+.cta-form button{
+  flex:none;padding:.7rem 1.3rem;border-radius:10px;border:none;background:#7fe0d0;color:#06352d;
+  font-weight:800;font-size:.92rem;cursor:pointer;transition:transform .2s ease,background .2s ease;
+}
+.cta-form button:hover{transform:translateY(-2px);background:#9aecdf}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 28px rgba(29,78,111,.35);
+  opacity:0;transition:transform .3s ease,opacity .3s ease;pointer-events:none;z-index:99;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Footer */
+.site-footer{background:#132f44;color:#b9d2e2;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#b9d2e2}
+.site-footer a:hover{color:#7fe0d0;text-decoration:none}
+.footer-brand p{font-size:.88rem;margin:.6rem 0 0;color:#9bb8cb}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fadc2;
+}
+.footer-bottom a{color:#8fadc2}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(29,78,111,.3);opacity:0;transform:translateY(12px);
+  transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;transform:translateY(0)}
+.to-top:hover{background:var(--accent);color:#04241f}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(29,78,111,.12);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .4rem;border-bottom:1px solid var(--line)}
+  .main-nav a::after{display:none}
+  .nav-cta{text-align:center;margin-top:.6rem;border-bottom:none!important}
+  .grid-3,.job-list,.split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  .grid-4,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="密九一人才网网页版 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>密九一人才网网页版<small>MI 91 TALENT · 品牌官方站</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage">平台优势</a></li>
+        <li><a href="#jobs">热门岗位</a></li>
+        <li><a href="#login">网页版功能</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#apply">立即使用</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年度升级</span>
+        <h1 id="heroTitle">密九一人才网网页版，让每一次投递都<span>更接近录用</span></h1>
+        <p>密九一人才网网页版是面向企业与求职者的招聘服务平台。浏览器打开即可登录，简历与岗位在多端之间实时同步，岗位匹配、沟通提醒、面试安排全部收拢在一个页面完成，无需下载任何客户端。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apply">免费注册使用</a>
+          <a class="btn btn-ghost" href="#jobs">查看在招岗位</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>26.8万</strong><span>累计在招岗位</span></li>
+          <li><strong>9.4万家</strong><span>合作招聘企业</span></li>
+          <li><strong>96%</strong><span>网页版访问成功率</span></li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <h2>快速检索职位</h2>
+        <form class="quick-search" id="quickSearch" role="search" aria-label="职位快速搜索">
+          <label class="sr-only" for="quickInput">输入职位名称或技能关键词</label>
+          <input id="quickInput" type="search" placeholder="如：前端 / 财务 / 仓储主管" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <ul class="hot-tags" aria-label="热门搜索词">
+          <li>数据分析</li><li>机械设计</li><li>行政人事</li><li>电商运营</li><li>供应链</li><li>客户成功</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantage" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2 id="advTitle">为什么选择密九一人才网网页版</h2>
+        <p>从登录到入职，密九一人才网网页版把招聘流程中反复跳转的环节压缩到同一处，企业与求职者都能在几秒内看到下一步该做什么。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">登</div>
+          <h3>网页直连，无需安装</h3>
+          <p>密九一人才网网页版支持主流浏览器直接访问，登录入口固定，历史投递记录、沟通消息与面试日程随账号同步，换设备也能接着谈。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge teal" aria-hidden="true">配</div>
+          <h3>岗位匹配更精准</h3>
+          <p>系统依据简历中的技能、年限与期望区域生成推荐岗位，匹配度越高排序越靠前，减少求职者在无关岗位间反复筛选的时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">联</div>
+          <h3>双向沟通全程留痕</h3>
+          <p>沟通记录、面试邀约与反馈建议统一保存，企业端可标记待处理事项，求职者也能随时回看每一步进展，避免信息遗漏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge teal" aria-hidden="true">安</div>
+          <h3>信息核验与隐私保护</h3>
+          <p>招聘主体与联系方式需经核验后展示，简历中的手机号可按需隐藏，只有明确投递的企业才可查看完整联系方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" aria-labelledby="jobTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">在招岗位</span>
+        <h2 id="jobTitle">密九一人才网网页版今日热门职位</h2>
+        <p>以下岗位信息每日更新，点击标签可快速筛选不同职能方向。岗位数据均为示例展示，用于说明筛选与收藏功能。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按职能筛选岗位">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tech" aria-pressed="false">技术研发</button>
+        <button class="chip" data-filter="ops" aria-pressed="false">运营市场</button>
+        <button class="chip" data-filter="func" aria-pressed="false">职能管理</button>
+        <button class="chip" data-filter="make" aria-pressed="false">生产制造</button>
+      </div>
+      <div class="job-list" id="jobList">
+        <article class="job" data-cat="tech">
+          <div class="job-top">
+            <h3>前端开发工程师</h3>
+            <span class="salary">12K-20K</span>
+          </div>
+          <p class="meta">杭州 · 3年经验 · 本科 · 云服务平台</p>
+          <ul class="tags"><li>技术研发</li><li>Vue</li><li>响应式</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="128" aria-live="polite">♡ 有意向 128</button>
+          </div>
+        </article>
+        <article class="job" data-cat="ops">
+          <div class="job-top">
+            <h3>电商运营主管</h3>
+            <span class="salary">10K-16K</span>
+          </div>
+          <p class="meta">苏州 · 4年经验 · 大专 · 消费品牌</p>
+          <ul class="tags"><li>运营市场</li><li>投放</li><li>活动策划</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="96" aria-live="polite">♡ 有意向 96</button>
+          </div>
+        </article>
+        <article class="job" data-cat="func">
+          <div class="job-top">
+            <h3>人力资源专员</h3>
+            <span class="salary">7K-11K</span>
+          </div>
+          <p class="meta">合肥 · 2年经验 · 本科 · 智能制造</p>
+          <ul class="tags"><li>职能管理</li><li>招聘</li><li>员工关系</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="71" aria-live="polite">♡ 有意向 71</button>
+          </div>
+        </article>
+        <article class="job" data-cat="make">
+          <div class="job-top">
+            <h3>仓储供应主管</h3>
+            <span class="salary">9K-13K</span>
+          </div>
+          <p class="meta">宁波 · 5年经验 · 大专 · 冷链物流</p>
+          <ul class="tags"><li>生产制造</li><li>仓储</li><li>排班</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="58" aria-live="polite">♡ 有意向 58</button>
+          </div>
+        </article>
+        <article class="job" data-cat="tech">
+          <div class="job-top">
+            <h3>数据分析师</h3>
+            <span class="salary">13K-22K</span>
+          </div>
+          <p class="meta">上海 · 3年经验 · 本科 · 互联网医疗</p>
+          <ul class="tags"><li>技术研发</li><li>SQL</li><li>可视化</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="143" aria-live="polite">♡ 有意向 143</button>
+          </div>
+        </article>
+        <article class="job" data-cat="func">
+          <div class="job-top">
+            <h3>财务会计</h3>
+            <span class="salary">8K-12K</span>
+          </div>
+          <p class="meta">武汉 · 3年经验 · 本科 · 精密制造</p>
+          <ul class="tags"><li>职能管理</li><li>成本核算</li><li>税务</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="64" aria-live="polite">♡ 有意向 64</button>
+          </div>
+        </article>
+        <article class="job" data-cat="ops">
+          <div class="job-top">
+            <h3>客户成功经理</h3>
+            <span class="salary">11K-18K</span>
+          </div>
+          <p class="meta">成都 · 4年经验 · 本科 · 企业服务</p>
+          <ul class="tags"><li>运营市场</li><li>续约</li><li>客户培训</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="87" aria-live="polite">♡ 有意向 87</button>
+          </div>
+        </article>
+        <article class="job" data-cat="make">
+          <div class="job-top">
+            <h3>机械设计工程师</h3>
+            <span class="salary">10K-17K</span>
+          </div>
+          <p class="meta">无锡 · 4年经验 · 本科 · 自动化设备</p>
+          <ul class="tags"><li>生产制造</li><li>三维建模</li><li>工艺</li></ul>
+          <div class="job-foot">
+            <button class="ghost-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="ghost-btn like" data-count="52" aria-live="polite">♡ 有意向 52</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="login" aria-labelledby="loginTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">网页版功能</span>
+        <h2 id="loginTitle">密九一人才网网页版登录后能做什么</h2>
+        <p>登录密九一人才网网页版账号后，页面会按身份自动切换视图。求职者看到的是简历完善度与岗位推荐，企业方看到的是候选人与待处理沟通，两端共用一套消息体系。</p>
+        <ul class="check-list">
+          <li><strong>一键登录与多端同步：</strong>账号信息、收藏岗位和沟通记录在桌面与手机上保持同一份数据。</li>
+          <li><strong>简历完善度提示：</strong>页面会指出缺少的经历或技能项，补齐后推荐岗位数量随之增加。</li>
+          <li><strong>沟通消息集中提醒：</strong>新消息、面试邀约与资料请求统一在顶部角标提示，点开即可回复。</li>
+          <li><strong>企业端职位管理：</strong>可批量刷新在招岗位、查看投递量趋势，并给候选人发送标准化邀约模板。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="求职者使用密九一人才网网页版查看岗位列表与沟通消息的桌面场景" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业动态</span>
+        <h2 id="newsTitle">近期招聘与人才市场观察</h2>
+        <p>围绕密九一人才网网页版的岗位数据变化，我们整理了近期值得关注的几则信息，帮助求职者与企业提前调整节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <p>年末技术岗位投递量环比上升约 14%，前端与数据分析方向竞争最为集中。平台上近三成岗位开放了远程面试环节，网页版内即可完成时间确认。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-09">2026年12月9日</time>
+          <p>制造业供应链岗位需求回暖，仓储与设备维护类职位平均薪资较上季度提升 6%。多家企业在密九一人才网网页版提交了批量招聘计划。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <p>企业端反馈显示，简历中明确写出项目成果与量化数据的候选人，进入面试的比例明显更高，建议求职者优先补充可验证经历。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <p>网页版沟通响应时长进一步缩短，平均首次回复时间压缩至两小时以内，面试邀约确认率同步提升。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于密九一人才网网页版的问答</h2>
+        <p>以下是用户最常咨询的问题，点击标题即可展开查看对应说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>密九一人才网网页版需要下载客户端吗？</summary>
+          <p>不需要。使用浏览器打开官网即可登录并完成岗位检索、简历投递与在线沟通，桌面端与移动端使用同一账号，数据实时同步。</p>
+        </details>
+        <details>
+          <summary>网页版登录入口在哪里？</summary>
+          <p>页面右上角的“立即使用”按钮即为登录与注册入口，支持手机号验证码登录，登录后可在个人中心查看历史投递与沟通记录。</p>
+        </details>
+        <details>
+          <summary>简历信息可以控制谁能看到吗？</summary>
+          <p>可以。你在网页版中可设置简历公开范围，手机号与邮箱支持按需隐藏，只有你主动投递或同意沟通的企业才能查看完整联系方式。</p>
+        </details>
+        <details>
+          <summary>企业发布岗位需要多久审核？</summary>
+          <p>提交招聘主体与岗位信息后，通常在一个工作日内完成核验，审核通过后岗位会在网页版对应分类中展示并进入搜索索引。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" aria-labelledby="applyTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="applyTitle">现在就开始使用密九一人才网网页版</h2>
+          <p>填写常用邮箱或手机号，我们会把登录链接与使用指引发送给你，并提供岗位匹配结果预览。</p>
+        </div>
+        <form class="cta-form" id="applyForm" novalidate>
+          <label class="sr-only" for="applyInput">邮箱或手机号</label>
+          <input id="applyInput" type="text" placeholder="请输入邮箱或手机号" autocomplete="email">
+          <button type="submit">获取登录链接</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>密九一人才网</h3>
+        <p>专注企业与求职者高效连接的招聘服务平台，网页版免安装、多端同步，让岗位匹配与沟通更直接。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#advantage">平台优势</a></li>
+          <li><a href="#jobs">热门岗位</a></li>
+          <li><a href="#login">网页版功能</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>求职服务</h3>
+        <ul>
+          <li><a href="#jobs">岗位检索</a></li>
+          <li><a href="#login">简历管理</a></li>
+          <li><a href="#news">市场动态</a></li>
+          <li><a href="#apply">账号注册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>企业服务</h3>
+        <ul>
+          <li><a href="#apply">发布职位</a></li>
+          <li><a href="#login">候选人管理</a></li>
+          <li><a href="#faq">审核说明</a></li>
+          <li><a href="#apply">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 密九一人才网网页版 · 保留所有权利</span>
+      <span>本页面为密九一人才网网页版品牌展示内容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var jobs = Array.prototype.slice.call(document.querySelectorAll('.job'));
+  var jobList = document.getElementById('jobList');
+  var emptyTip = null;
+
+  function filterJobs(cat){
+    var visible = 0;
+    jobs.forEach(function(job){
+      var show = (cat === 'all' || job.dataset.cat === cat);
+      job.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('p');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '当前分类暂无在招岗位，可切换其他分类查看。';
+        jobList.appendChild(emptyTip);
+      }
+      emptyTip.style.display = 'block';
+    }else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      filterJobs(chip.dataset.filter);
+    });
+  });
+
+  /* 快速搜索过滤 */
+  var quickSearch = document.getElementById('quickSearch');
+  var quickInput = document.getElementById('quickInput');
+  quickSearch.addEventListener('submit', function(e){
+    e.preventDefault();
+    var key = quickInput.value.trim();
+    if(!key){
+      filterJobs('all');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+      toast('请输入职位名称或技能关键词');
+      return;
+    }
+    var hit = 0;
+    jobs.forEach(function(job){
+      var text = job.textContent.toLowerCase();
+      var match = text.indexOf(key.toLowerCase()) > -1;
+      job.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    if(emptyTip) emptyTip.style.display = 'none';
+    if(hit === 0 && !emptyTip){
+      emptyTip = document.createElement('p');
+      emptyTip.className = 'empty-tip';
+      emptyTip.textContent = '未找到与“' + key + '”匹配的岗位，请尝试其他关键词。';
+      jobList.appendChild(emptyTip);
+    }else if(emptyTip){
+      emptyTip.textContent = '未找到与“' + key + '”匹配的岗位，请尝试其他关键词。';
+      emptyTip.style.display = 'block';
+    }
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    toast('已筛选出 ' + hit + ' 个相关岗位');
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏该岗位' : '已收藏该岗位');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    var active = false;
+    btn.addEventListener('click', function(){
+      active = !active;
+      var now = active ? base + 1 : base;
+      btn.textContent = (active ? '♥ 已意向 ' : '♡ 有意向 ') + now;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  });
+
+  /* 表单提交反馈 */
+  var applyForm = document.getElementById('applyForm');
+  var applyInput = document.getElementById('applyInput');
+  applyForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = applyInput.value.trim();
+    if(!v){ toast('请先填写邮箱或手机号'); applyInput.focus(); return; }
+    if(!/^(\d{6,15}|[^\s@]+@[^\s@]+\.[^\s@]+)$/.test(v)){ toast('格式有误，请检查后重试'); return; }
+    toast('登录链接已发送，请注意查收');
+    applyInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
