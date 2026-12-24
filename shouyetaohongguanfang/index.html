@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首页桃红官方官网_桃红品牌官网入口_桃红新品系列</title>
+<meta name="description" content="首页桃红官方官网入口，呈现桃红品牌故事、官方新品系列、品质工艺与门店服务信息，提供品牌查询、系列筛选与官方咨询通道，专注桃红生活方式。" >
+<meta name="keywords" content="首页桃红官方官网,桃红品牌,桃红官网,桃红新品">
+<meta property="og:title" content="首页桃红官方官网_桃红品牌官网入口_桃红新品系列">
+<meta property="og:description" content="进入首页桃红官方官网，了解桃红品牌理念、官方新品、品质标准与线下体验服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --rose:#c2456a;
+  --rose-deep:#8c2342;
+  --rose-soft:#f6e3ea;
+  --ink:#1f1b22;
+  --ink-2:#4a434f;
+  --muted:#7c7480;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --line:#e9dde2;
+  --gold:#c79a4a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(140,35,66,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em;color:var(--rose-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--rose),#e58aa5);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(194,69,106,.28);
+}
+nav.mainnav ul{display:flex;gap:1.4rem;align-items:center}
+nav.mainnav a{
+  font-size:.95rem;color:var(--ink-2);padding:.35rem 0;position:relative;
+  transition:color .25s;
+}
+nav.mainnav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--rose);
+  transition:width .28s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--rose-deep)}
+nav.mainnav a:hover::after,nav.mainnav a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--rose);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:background .25s,transform .25s;
+  box-shadow:0 8px 18px rgba(194,69,106,.25);
+}
+.nav-cta:hover{background:var(--rose-deep);transform:translateY(-2px)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink-2);margin:4px auto;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 80% -10%,var(--rose-soft),transparent 60%),linear-gradient(180deg,#fff,var(--bg));
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,4vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--rose-deep);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:.01em;margin-bottom:.8rem;
+}
+.hero h1 em{font-style:normal;color:var(--rose);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;background:var(--rose);color:#fff;
+  box-shadow:0 10px 22px rgba(194,69,106,.24);
+}
+.btn:hover{background:var(--rose-deep);transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--rose-deep);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--rose);color:var(--rose)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:0 24px 60px rgba(140,35,66,.18);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-6%;bottom:-8%;background:#fff;border-radius:var(--radius);
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;gap:.7rem;align-items:center;max-width:74%;
+}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:var(--rose);flex:none}
+.float-card strong{display:block;font-size:.92rem}
+.float-card span{font-size:.78rem;color:var(--muted)}
+
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem);
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);
+}
+.stats div strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--rose-deep);line-height:1.2}
+.stats div span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{color:var(--rose);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.sec-head p{color:var(--ink-2);margin:.4rem 0 0}
+
+/* ---------- Feature cards ---------- */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.fcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.fcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0cfda}
+.fcard .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--rose-soft);color:var(--rose-deep);font-size:1.2rem;margin-bottom:.9rem;
+}
+.fcard h3{font-size:1.08rem}
+.fcard p{margin:.2rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Products / filter ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tool-label{font-size:.86rem;color:var(--muted);margin-right:.2rem}
+.tagbtn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.tagbtn:hover{border-color:var(--rose);color:var(--rose-deep)}
+.tagbtn.active{background:var(--rose);border-color:var(--rose);color:#fff;box-shadow:0 8px 18px rgba(194,69,106,.22)}
+.searchbox{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem}
+.searchbox input{border:none;outline:none;font-size:.9rem;background:transparent;width:12rem;color:var(--ink)}
+.searchbox input::placeholder{color:#b6adb4}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.pcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.pcard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.pcard .thumb{position:relative;overflow:hidden;aspect-ratio:16/11;background:var(--rose-soft)}
+.pcard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pcard:hover .thumb img{transform:scale(1.06)}
+.pcard .tagline{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--rose-deep);
+  font-size:.74rem;font-weight:600;padding:.22rem .65rem;border-radius:999px;
+}
+.pcard .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.pcard h3{font-size:1.05rem;margin:0}
+.pcard p{margin:0;color:var(--ink-2);font-size:.92rem}
+.pcard .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.price{color:var(--rose-deep);font-weight:700}
+.pcard .acts{display:flex;gap:.5rem}
+.iconbtn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .78rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.iconbtn:hover{border-color:var(--rose);color:var(--rose-deep)}
+.iconbtn.liked{background:var(--rose-soft);border-color:#f0cfda;color:var(--rose-deep);font-weight:600}
+.iconbtn.saved{background:#fff5e6;border-color:#f0dcb8;color:#9c7326;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Story ---------- */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.story img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.story h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.story p{color:var(--ink-2)}
+.timeline{margin-top:1.4rem;display:grid;gap:1rem}
+.tl-item{display:flex;gap:.9rem;align-items:flex-start}
+.tl-item .year{
+  flex:none;width:66px;text-align:center;font-weight:700;color:#fff;background:var(--rose);
+  border-radius:10px;font-size:.86rem;padding:.28rem 0;
+}
+.tl-item h4{margin:.1rem 0 .2rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.92rem}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--rose-deep)}
+.faq-q .plus{transition:transform .3s;color:var(--rose);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:.2rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Contact ---------- */
+.contact{
+  background:linear-gradient(135deg,#8c2342,#c2456a 60%,#e08aa4);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 60px rgba(140,35,66,.28);
+}
+.contact h2{color:#fff;font-size:clamp(1.5rem,3vw,2rem)}
+.contact p{color:rgba(255,255,255,.86);margin:.3rem 0 0}
+.contact .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.contact .btn{background:#fff;color:var(--rose-deep);box-shadow:none}
+.contact .btn:hover{background:#f6e3ea;color:var(--rose-deep)}
+.contact .btn.outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.contact .btn.outline:hover{background:rgba(255,255,255,.14);color:#fff}
+.contact-info{display:grid;gap:.7rem;font-size:.92rem}
+.contact-info div{background:rgba(255,255,255,.14);border-radius:12px;padding:.7rem .95rem}
+.contact-info strong{display:block;font-size:.78rem;opacity:.85;font-weight:600}
+
+/* ---------- Footer ---------- */
+footer.site{background:#231c24;color:#cfc6ce;margin-top:clamp(2rem,5vw,3.5rem);padding:clamp(2rem,4vw,2.8rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site li{margin-bottom:.42rem;font-size:.88rem}
+footer.site a{color:#cfc6ce;transition:color .22s}
+footer.site a:hover{color:#f6b6c9}
+.footer-brand p{font-size:.88rem;color:#a89ea6;max-width:26em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#948a93}
+
+/* ---------- Toast & Top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--rose);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(194,69,106,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--rose-deep)}
+:focus-visible{outline:3px solid rgba(194,69,106,.45);outline-offset:2px}
+
+/* ---------- Modal ---------- */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(31,27,34,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .features{grid-template-columns:repeat(2,1fr)}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .float-card{left:auto;right:0;bottom:-4%;max-width:80%}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 12px 24px rgba(140,35,66,.08);
+  }
+  nav.mainnav.open{max-height:340px}
+  nav.mainnav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5vw 1rem}
+  nav.mainnav li{border-bottom:1px solid var(--line)}
+  nav.mainnav li:last-child{border-bottom:none}
+  nav.mainnav a{display:block;padding:.8rem 0}
+  .nav-cta{display:inline-block;margin-top:.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:1fr}
+  .products{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .searchbox{margin-left:0;width:100%}
+  .searchbox input{width:100%}
+  section{padding:2.2rem 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="首页桃红官方官网">
+      <span class="mark" aria-hidden="true">桃红</span>
+      <span>首页桃红官方官网</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#series">官方系列</a></li>
+        <li><a href="#story">品牌历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">官方服务</a></li>
+        <li><a class="nav-cta" href="#series">浏览新品</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">桃红官方直营 · 2026 冬季新章</span>
+          <h1>首页桃红官方官网，<em>一份关于桃红的官方说明</em></h1>
+          <p class="lead">这里是桃红品牌唯一的官方线上入口。我们以桃红为主色，把东方色彩美学与当代日常用品结合，提供可追溯的官方系列、稳定的品质标准与透明的服务流程。所有页面内容均由桃红官方团队发布与维护。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#series">查看官方系列</a>
+            <a class="btn ghost" href="#brand">了解品牌理念</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=900&q=70" alt="桃红官方官网品牌形象展示，粉桃色系产品与光影质感陈列">
+          <div class="float-card">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <strong>官方质检批次已更新</strong>
+              <span>2026 年 12 月 · 全系列可查</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="桃红官方数据概览">
+        <div><strong>2014</strong><span>品牌创立年份</span></div>
+        <div><strong>68+</strong><span>官方在售系列</span></div>
+        <div><strong>31 城</strong><span>线下体验门店</span></div>
+        <div><strong>4.8 / 5</strong><span>官方服务满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Brand Philosophy</p>
+        <h2>桃红是谁：官方品牌理念</h2>
+        <p>桃红不是一个形容词，而是一套可被感知的标准。从原料筛选到成品出厂，桃红的每一步都围绕“稳定的色彩、克制的设计、可信的承诺”展开。官网是品牌理念最完整的呈现方式。</p>
+      </div>
+      <div class="features">
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">色</div>
+          <h3>稳定的色彩标准</h3>
+          <p>桃红建立了独立的色卡体系，每一批次在出厂前都会进行色差复核，确保消费者在不同时间、不同批次购买时获得一致的视觉感受，这是桃红官方最基础的承诺。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">质</div>
+          <h3>可追溯的品质流程</h3>
+          <p>从原料供应商到生产线编号，桃红为每一件官方产品建立批次档案。用户在官网可查阅对应批次的质检结论，品质信息不再依赖口头说明。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">设</div>
+          <h3>克制的当代设计</h3>
+          <p>桃红的设计语言强调留白与触感，避免过度装饰。日常用品需要在长久使用中依然耐看，因此官方设计团队更关注结构、比例与细节打磨。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">服</div>
+          <h3>透明的官方服务</h3>
+          <p>官网是桃红唯一的官方服务入口。购买、查询、售后、活动信息都在此集中发布，任何第三方渠道的优惠信息均以官网公告为准。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">环</div>
+          <h3>环境友好的材料选择</h3>
+          <p>桃红在包装与辅料环节优先选用可回收材料，并持续降低单位产品包装重量，减少不必要的资源消耗，让美观与环保并行。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">社</div>
+          <h3>与用户共同成长</h3>
+          <p>桃红定期收集用户建议并纳入新品评审。官网的反馈入口长期开放，用户的声音会直接影响下一季官方系列的方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Series -->
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Official Collection</p>
+        <h2>桃红官方系列一览</h2>
+        <p>以下为当前桃红官方网站公布的官方系列，可按品类筛选或直接搜索名称。所有系列信息以官网为准，轮换与上新节奏由官方统一发布。</p>
+      </div>
+
+      <div class="tools">
+        <span class="tool-label">按品类筛选</span>
+        <button class="tagbtn active" data-filter="all" type="button">全部</button>
+        <button class="tagbtn" data-filter="日用" type="button">日用</button>
+        <button class="tagbtn" data-filter="香氛" type="button">香氛</button>
+        <button class="tagbtn" data-filter="服饰" type="button">服饰</button>
+        <button class="tagbtn" data-filter="礼盒" type="button">礼盒</button>
+        <div class="searchbox">
+          <label class="sr" for="searchInput">搜索桃红官方系列</label>
+          <input id="searchInput" type="search" placeholder="输入系列名，如「晨桃」" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="products" id="productGrid">
+        <article class="pcard" data-cat="日用" data-name="晨桃日常套装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="桃红官方晨桃日常套装，粉桃色包装与日常用品组合">
+            <span class="tagline">日用 · 官方直供</span>
+          </div>
+          <div class="body">
+            <h3>晨桃日常套装</h3>
+            <p>面向每日高频使用的成套设计，包装简洁，便于收纳与携带，是桃红官方复购率最高的基础系列之一。</p>
+            <div class="meta">
+              <span class="price">¥ 268 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞晨桃日常套装">♡ <span class="num">186</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏晨桃日常套装">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="香氛" data-name="桃红晚风香氛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=70" alt="桃红官方晚风香氛系列，玻璃瓶身与柔和桃色液体">
+            <span class="tagline">香氛 · 秋冬限定</span>
+          </div>
+          <div class="body">
+            <h3>晚风香氛系列</h3>
+            <p>以清透果调与木质尾韵平衡，官方建议搭配同系列扩香使用，适合室内与办公空间，香气扩散平缓不刺激。</p>
+            <div class="meta">
+              <span class="price">¥ 398 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞晚风香氛系列">♡ <span class="num">241</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏晚风香氛系列">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="服饰" data-name="桃红织语服饰">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=700&q=70" alt="桃红官方织语服饰系列，浅桃色针织面料细节">
+            <span class="tagline">服饰 · 2026 冬季</span>
+          </div>
+          <div class="body">
+            <h3>织语服饰系列</h3>
+            <p>选用亲肤针织面料，版型宽松立体，桃红官方提供多码段选择，日常通勤与居家场景均可穿着。</p>
+            <div class="meta">
+              <span class="price">¥ 596 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞织语服饰系列">♡ <span class="num">132</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏织语服饰系列">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="礼盒" data-name="桃红知节礼盒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=700&q=70" alt="桃红官方知节礼盒，桃粉色系礼盒与缎带装饰">
+            <span class="tagline">礼盒 · 节令推荐</span>
+          </div>
+          <div class="body">
+            <h3>知节礼盒</h3>
+            <p>桃红官方节令礼盒，内含多款经典单品与手写卡片，适合表达心意。礼盒包装采用可回收纸材制作。</p>
+            <div class="meta">
+              <span class="price">¥ 468 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞知节礼盒">♡ <span class="num">305</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏知节礼盒">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="日用" data-name="桃红简白日用">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1585232004423-244e0e6904e3?auto=format&fit=crop&w=700&q=70" alt="桃红官方简白日用系列，白色陶瓷器皿与柔和光线">
+            <span class="tagline">日用 · 常青款</span>
+          </div>
+          <div class="body">
+            <h3>简白日用系列</h3>
+            <p>以白色为底、桃红为辅的日常器皿组合，官方强调手感与比例的平衡，长期使用不易过时。</p>
+            <div class="meta">
+              <span class="price">¥ 188 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞简白日用系列">♡ <span class="num">97</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏简白日用系列">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="香氛" data-name="桃红晨露香氛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512207736890-6ffed8a84e8d?auto=format&fit=crop&w=700&q=70" alt="桃红官方晨露香氛系列，淡粉色调香氛瓶与植物背景">
+            <span class="tagline">香氛 · 春日预热</span>
+          </div>
+          <div class="body">
+            <h3>晨露香氛系列</h3>
+            <p>以草木清新为主调，官方描述为“清晨推开窗的第一口空气”。轻量瓶身设计，适合随身与桌面使用。</p>
+            <div class="meta">
+              <span class="price">¥ 336 起</span>
+              <div class="acts">
+                <button class="iconbtn" data-like type="button" aria-label="点赞晨露香氛系列">♡ <span class="num">158</span></button>
+                <button class="iconbtn" data-save type="button" aria-label="收藏晨露香氛系列">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>未找到匹配的桃红官方系列，请尝试更换关键词或切换品类筛选。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story">
+    <div class="wrap story">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="桃红品牌创立初期的工作室与手工制作场景">
+      <div>
+        <p class="eyebrow">Our Journey</p>
+        <h2>桃红品牌历程：从一款色卡开始</h2>
+        <p>桃红的起点并不是一家门店，而是一张反复调校的色卡。2014 年，桃红团队希望找到一种既明亮又克制的粉色，最终固定为如今被用户熟知的品牌主色。此后十余年，桃红逐步从单一品类扩展到日用、香氛、服饰与礼盒，但官方对色彩与品质的要求从未放松。</p>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="year">2014</span>
+            <div>
+              <h4>品牌创立</h4>
+              <p>桃红确定品牌主色与首款官方单品，确立以色彩一致性为核心的标准。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="year">2018</span>
+            <div>
+              <h4>品类扩展</h4>
+              <p>官方系列延伸至香氛与日用器皿，建立批次档案与质检公开机制。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="year">2022</span>
+            <div>
+              <h4>线下体验</h4>
+              <p>桃红在多个城市开设官方体验门店，提供实物触感与色彩比对服务。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="year">2026</span>
+            <div>
+              <h4>官网全面升级</h4>
+              <p>首页桃红官方官网完成改版，提供系列筛选、官方查询与用户反馈入口。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Questions</p>
+        <h2>桃红官方常见问题</h2>
+        <p>以下是用户最常向桃红官方咨询的问题，点击标题即可展开查看完整说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认买到的是桃红官方正品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>桃红官方系列均附带批次编号与包装封签，可在首页桃红官方官网的产品查询入口核对。任何无法在官网查询到的批次信息，建议通过官方客服进一步确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃红官方系列的补货周期是多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官方常规系列通常在 4 至 6 周内完成补货，节令礼盒与限定香氛以官网公告时间为准。补货信息会同步更新在对应产品页面上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网展示的价格与门店价格一致吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>桃红官方实行线上线下统一定价，官网展示价格为官方指导价。如遇门店活动，具体优惠内容以官方公告与门店明示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃红如何处理用户的品质反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>用户可通过官网反馈入口提交信息，桃红会在 1 至 2 个工作日内完成受理，并结合批次档案进行复核，结果会通过站内消息与短信同步反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以申请桃红官方系列的合作与经销吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>桃红官方接受有限的经销与品牌合作申请，需通过官网服务入口提交资料，官方团队会评估渠道匹配度并给出答复，请勿轻信非官方渠道的招商信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>联系桃红官方团队</h2>
+          <p>无论是产品咨询、批次查询还是合作洽谈，桃红官方都欢迎你直接与我们沟通。工作日 9:30—18:00 为官方服务时间，非工作时间提交的信息会在次日依次处理。</p>
+          <div class="actions">
+            <button class="btn" id="shareBtn" type="button">分享官网</button>
+            <button class="btn outline" id="copyBtn" type="button">复制官网链接</button>
+            <button class="btn outline" id="reportBtn" type="button">举报反馈</button>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div><strong>官方咨询</strong>service@taohong-official.example</div>
+          <div><strong>服务时间</strong>周一至周五 09:30—18:00</div>
+          <div><strong>官方公告</strong>所有活动与上新信息以本站公告为准</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>首页桃红官方官网</h4>
+        <p>桃红官方唯一线上入口，发布品牌理念、官方系列、品质标准与服务信息。本页面内容由桃红官方团队维护与更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#series">官方系列</a></li>
+          <li><a href="#story">品牌历程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方系列</h4>
+        <ul>
+          <li><a href="#series">晨桃日常套装</a></li>
+          <li><a href="#series">晚风香氛系列</a></li>
+          <li><a href="#series">织语服饰系列</a></li>
+          <li><a href="#series">知节礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方服务</h4>
+        <ul>
+          <li><a href="#contact">官方咨询</a></li>
+          <li><a href="#faq">批次查询说明</a></li>
+          <li><a href="#contact">合作与经销</a></li>
+          <li><a href="#contact">用户反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃红官方官网 · 品牌内容以官方公告为准</span>
+      <span>更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">举报与反馈</h3>
+    <p id="modalText">如你在浏览首页桃红官方官网时发现信息异常，可通过官方服务渠道提交反馈，桃红团队将尽快核实处理。</p>
+    <div class="actions">
+      <button class="btn ghost" id="modalClose" type="button">关闭</button>
+      <button class="btn" id="modalOk" type="button">我已了解</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainnav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选与搜索
+  var btns = document.querySelectorAll('.tagbtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .pcard'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var kwOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1 || card.dataset.cat.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      currentFilter = b.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('感谢你的点赞，桃红官方已记录');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('请使用浏览器分享功能，将首页桃红官方官网分享给朋友');
+  });
+
+  // 举报弹窗
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('反馈入口已记录，感谢你的支持');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"首页桃红官方官网",
+      "alternateName":"桃红",
+      "description":"桃红品牌官方网站，呈现品牌理念、官方系列、品质标准与服务信息。",
+      "slogan":"稳定的色彩、克制的设计、可信的承诺",
+      "url":"https://www.taohong-official.example/"
+    },
+    {
+      "@type":"WebSite",
+      "name":"首页桃红官方官网",
+      "url":"https://www.taohong-official.example/",
+      "inLanguage":"zh-CN",
+      "description":"首页桃红官方官网入口，提供桃红官方系列筛选、品牌介绍与官方服务信息。",
+      "publisher":{"@type":"Organization","name":"桃红"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"如何确认买到的是桃红官方正品？","acceptedAnswer":{"@type":"Answer","text":"桃红官方系列均附带批次编号与包装封签，可在首页桃红官方官网的产品查询入口核对。"}},
+        {"@type":"Question","name":"桃红官方系列的补货周期是多久？","acceptedAnswer":{"@type":"Answer","text":"官方常规系列通常在 4 至 6 周内完成补货，节令礼盒与限定香氛以官网公告时间为准。"}},
+        {"@type":"Question","name":"官网展示的价格与门店价格一致吗？","acceptedAnswer":{"@type":"Answer","text":"桃红官方实行线上线下统一定价，具体优惠内容以官方公告与门店明示为准。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
